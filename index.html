@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Straightforward plans for teams ready to do their best work. Compare monthly and yearly pricing."
+    >
+    <meta name="theme-color" content="#f7f8fc">
+    <title>Plans &amp; pricing — Northstar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Northstar home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M18 3.5 21.7 14.3 32.5 18l-10.8 3.7L18 32.5l-3.7-10.8L3.5 18l10.8-3.7L18 3.5Z" fill="currentColor"/>
+            <circle cx="18" cy="18" r="3.2" fill="#F7F8FC"/>
+          </svg>
+        </span>
+        <span>northstar<span class="brand-period">.</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#get-started">Get started <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="pricing-section" id="plans" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE, THOUGHTFUL PRICING</p>
+          <h1 id="page-title">Good work starts<br class="mobile-break"> with a <span>clear plan.</span></h1>
+          <p class="intro-copy">Everything your team needs to find its rhythm and make meaningful progress.</p>
+
+          <div class="billing-area">
+            <div class="billing-toggle" role="group" aria-label="Choose billing period">
+              <button class="billing-button is-active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+              <button class="billing-button" id="yearly" type="button" aria-pressed="false">
+                Yearly <span class="toggle-save">Save 20%</span>
+              </button>
+            </div>
+            <p class="billing-note" id="billing-note" aria-live="polite">Billed monthly. Change plans whenever you like.</p>
+          </div>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card" aria-labelledby="starter-title">
+            <div class="plan-topline">
+              <span class="plan-icon plan-icon-slate" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 18.5h14M7.5 15.5V9m4.5 6.5V5m4.5 10.5v-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <span class="plan-kicker">FOR YOURSELF</span>
+            </div>
+            <h2 id="starter-title">Starter</h2>
+            <p class="plan-description">A little structure goes a long way.</p>
+            <div class="price-row">
+              <span class="price" data-monthly="$12" data-yearly="$115">$12</span>
+              <span class="price-unit">/ <span class="unit">month</span></span>
+            </div>
+            <p class="price-caption">per person, <span class="unit-caption">billed monthly</span></p>
+            <a class="plan-cta plan-cta-light" href="#get-started">Start with Starter <span aria-hidden="true">→</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">THE ESSENTIALS</p>
+            <ul class="feature-list">
+              <li><span class="check" aria-hidden="true">✓</span> Up to 3 projects</li>
+              <li><span class="check" aria-hidden="true">✓</span> Core planning tools</li>
+              <li><span class="check" aria-hidden="true">✓</span> Unlimited tasks</li>
+              <li><span class="check" aria-hidden="true">✓</span> 1 GB file storage</li>
+              <li><span class="check" aria-hidden="true">✓</span> Community support</li>
+            </ul>
+          </article>
+
+          <article class="plan-card plan-card-popular" aria-labelledby="pro-title">
+            <div class="popular-ribbon">MOST POPULAR</div>
+            <div class="plan-topline">
+              <span class="plan-icon plan-icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 2.4 5.2 5.6.7-4.1 3.8 1.1 5.5-5-2.8-5 2.8 1.1-5.5L4 8.9l5.6-.7L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="plan-kicker">FOR GROWING TEAMS</span>
+            </div>
+            <h2 id="pro-title">Pro</h2>
+            <p class="plan-description">Bring your best ideas together.</p>
+            <div class="price-row">
+              <span class="price" data-monthly="$24" data-yearly="$230">$24</span>
+              <span class="price-unit">/ <span class="unit">month</span></span>
+            </div>
+            <p class="price-caption">per person, <span class="unit-caption">billed monthly</span></p>
+            <a class="plan-cta plan-cta-primary" href="#get-started">Choose Pro <span aria-hidden="true">→</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">EVERYTHING IN STARTER, PLUS</p>
+            <ul class="feature-list">
+              <li><span class="check" aria-hidden="true">✓</span> Unlimited projects</li>
+              <li><span class="check" aria-hidden="true">✓</span> Shared team workspaces</li>
+              <li><span class="check" aria-hidden="true">✓</span> Project insights &amp; reports</li>
+              <li><span class="check" aria-hidden="true">✓</span> 100 GB file storage</li>
+              <li><span class="check" aria-hidden="true">✓</span> Priority email support</li>
+            </ul>
+          </article>
+
+          <article class="plan-card" aria-labelledby="team-title">
+            <div class="plan-topline">
+              <span class="plan-icon plan-icon-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M16 20v-1.6a3.4 3.4 0 0 0-3.4-3.4H7.4A3.4 3.4 0 0 0 4 18.4V20m15.5 0v-1.6a3.4 3.4 0 0 0-2.6-3.3M10 11.5a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Zm6.2-7.2a3.75 3.75 0 0 1 0 7.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="plan-kicker">FOR BIG AMBITIONS</span>
+            </div>
+            <h2 id="team-title">Team</h2>
+            <p class="plan-description">More room to do your best work.</p>
+            <div class="price-row">
+              <span class="price" data-monthly="$49" data-yearly="$470">$49</span>
+              <span class="price-unit">/ <span class="unit">month</span></span>
+            </div>
+            <p class="price-caption">per person, <span class="unit-caption">billed monthly</span></p>
+            <a class="plan-cta plan-cta-light" href="#get-started">Talk to our team <span aria-hidden="true">→</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">EVERYTHING IN PRO, PLUS</p>
+            <ul class="feature-list">
+              <li><span class="check" aria-hidden="true">✓</span> Advanced team controls</li>
+              <li><span class="check" aria-hidden="true">✓</span> Custom roles &amp; permissions</li>
+              <li><span class="check" aria-hidden="true">✓</span> SSO and enhanced security</li>
+              <li><span class="check" aria-hidden="true">✓</span> Unlimited file storage</li>
+              <li><span class="check" aria-hidden="true">✓</span> Dedicated support partner</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="reassurance" id="get-started">
+          <span class="reassurance-icon" aria-hidden="true">✳</span>
+          <p><strong>Not sure where to start?</strong> Try Pro free for 14 days. No credit card, no pressure.</p>
+          <a href="#faq">Let's talk <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="faq-section" id="faq" aria-labelledby="faq-title">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> GOOD TO KNOW</p>
+        <h2 id="faq-title">A few quick answers.</h2>
+        <div class="faq-grid">
+          <article>
+            <h3>Can I change plans later?</h3>
+            <p>Absolutely. Upgrade or downgrade whenever your team's needs change.</p>
+          </article>
+          <article>
+            <h3>What does yearly billing mean?</h3>
+            <p>Pay once for the year and save 20% compared with paying month to month.</p>
+          </article>
+          <article>
+            <h3>Is there a free trial?</h3>
+            <p>Yes. Every plan starts with a 14-day trial, and you won't need a credit card.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Northstar home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none"><path d="M18 3.5 21.7 14.3 32.5 18l-10.8 3.7L18 32.5l-3.7-10.8L3.5 18l10.8-3.7L18 3.5Z" fill="currentColor"/><circle cx="18" cy="18" r="3.2" fill="#F7F8FC"/></svg>
+        </span>
+        <span>northstar<span class="brand-period">.</span></span>
+      </a>
+      <p>Make room for good work. <span>© 2026 Northstar Studio</span></p>
+    </footer>
+  </body>
+</html>
